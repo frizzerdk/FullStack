@@ -1,1 +1,1 @@
-https://fullstackopen.com/en/part1/java_script
+https://fullstackopen.com/en/part1/java_script => Object methods
